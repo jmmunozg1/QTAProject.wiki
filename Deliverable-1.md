@@ -6,6 +6,23 @@ QTA will be a web application designed to automate and streamline the process of
 ## 1.2. Scope
 ## 1.3. Product Overview
 ### 1.3.1. Product Perspective
+The main functions of the system are
+
+**Call Logging:**
+Allows users to enter details of technical support calls, including customer information, problem description and category.
+
+**Ticket creation:**
+Automate the creation of electronic tickets from recorded call information. Assign unique tracking numbers to each ticket.
+
+**Ticket management:**
+Provide an interface for support agents to view, update and track the progress of assigned tickets. Change the status of tickets and add follow-up notes.
+
+System conditions and restrictions are:
+
+**Secure access:** Access to the system will be protected to ensure information security.
+**Browser compatibility:** The system shall be compatible with a variety of web browsers.
+**Scalability:** The system shall be able to handle an increasing volume of support calls without reducing performance.
+**Availability:** The system shall be available for use during service hours.
 ### 1.3.2 Product Functions
 ### 1.3.3 User Characteristics
 ### 1.3.4 Limitations
