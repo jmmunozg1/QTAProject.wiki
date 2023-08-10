@@ -20,8 +20,11 @@ Provide an interface for support agents to view, update and track the progress o
 System conditions and restrictions are:
 
 **Secure access:** Access to the system will be protected to ensure information security.
+
 **Browser compatibility:** The system shall be compatible with a variety of web browsers.
+
 **Scalability:** The system shall be able to handle an increasing volume of support calls without reducing performance.
+
 **Availability:** The system shall be available for use during service hours.
 ### 1.3.2 Product Functions
 ### 1.3.3 User Characteristics
