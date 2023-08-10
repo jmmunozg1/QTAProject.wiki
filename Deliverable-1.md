@@ -9,7 +9,7 @@ QTA will be a web application designed to automate and streamline the process of
 ### 1.3.2 Product Functions
 ### 1.3.3 User Characteristics
 ### 1.3.4 Limitations
-## 1.4. Definitiona
+## 1.4. Definitions
 # 2. References
 # 3. Specific Requirements
 ## 3.1. External Interfaces
