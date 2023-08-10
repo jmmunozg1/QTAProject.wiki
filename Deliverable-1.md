@@ -1,2 +1,5 @@
 # 1. Introduction
 ## 1.1. Propuses
+The primary objective of this project is to develop a software solution named QTA (Quicker Ticket Assistant) to address the critical need of the medical devices company to effectively record and manage technical support calls received from their clients and users. Currently, the company lacks a centralized system to document and track these interactions, leading to inefficiency and loss of valuable information.
+
+QTA will be a web application designed to automate and streamline the process of handling technical support calls. Its purpose is to enable the technical support staff to easily create electronic tickets for each received call. Each ticket will encompass comprehensive details of the call, including customer information, problem description, categorization, priority, and current status.
