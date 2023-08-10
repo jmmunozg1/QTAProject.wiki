@@ -6,6 +6,7 @@ QTA will be a web application designed to automate and streamline the process of
 ## 1.2. Scope
 ## 1.3. Product Overview
 ### 1.3.1. Product Perspective
+### 1.3.2 Product Functions
 The main functions of the system are
 
 **Call Logging:**
@@ -26,7 +27,6 @@ System conditions and restrictions are:
 **Scalability:** The system shall be able to handle an increasing volume of support calls without reducing performance.
 
 **Availability:** The system shall be available for use during service hours.
-### 1.3.2 Product Functions
 ### 1.3.3 User Characteristics
 ### 1.3.4 Limitations
 ## 1.4. Definitions
