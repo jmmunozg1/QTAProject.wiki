@@ -10,7 +10,7 @@ QTA will be a web application designed to automate and streamline the process of
 ### 1.3.3 User Characteristics
 ### 1.3.4 Limitations
 ## 1.4. Definitions
-*QTA:* This is the name of the product is being developed and it means Quicker Ticket Assistant
+**QTA:** This is the name of the product is being developed and it means Quicker Ticket Assistant
 # 2. References
 # 3. Specific Requirements
 ## 3.1. External Interfaces
