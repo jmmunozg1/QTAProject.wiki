@@ -20,8 +20,6 @@
 
 **Tasks:** Pending to make the video and plan the pitch
 
-Translated with www.DeepL.com/Translator (free version)
-
 
 
 
