@@ -1,8 +1,6 @@
 # 1. Introduction
 ## 1.1. Purpose
-The main objective of this project is to develop a software product that addresses the critical need of the medical device company "Quidel Ortho" to efficiently record and manage technical support calls received from its customers. Currently, the company lacks a system to document and track these interactions, resulting in inefficiencies and the loss of valuable information.
-
-QTA will be a web application designed to automate and streamline the process of managing technical support calls. Our goal is to improve and accelerate customer service through a request management system. 
+The main objective of this project is to develop a software product that addresses the critical need of the medical device company "Quidel Ortho" to efficiently record and manage technical support calls received from its customers. Currently, the company lacks a system to document and track these interactions, resulting in inefficiencies and the loss of valuable information. QTA will be a web application designed to automate and streamline the process of managing technical support calls. Our goal is to improve and accelerate customer service through a request management system. 
 ## 1.2. Scope
 QTA is a request management system. This web-based system will log and manage calls received by the technical support line of a medical device company. 
 
