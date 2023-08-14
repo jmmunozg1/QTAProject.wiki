@@ -132,42 +132,25 @@ Some types of software that may be relevant when developing the project proposed
 
 ***Support Call Log Entry Form:***
 
-**Customer Name:** [Text]
- 
-**Contact Number:** [Phone Number]
- 
-**Problem Description:** [Descriptive Text]
-
-**Problem Category:** [Drop-down list with options such as "Hardware", "Software", "Network", etc.]
-
-**Priority:** [Drop down list with options such as "High", "Medium", "Low"]
-
-**Date and Time of the Call:** [Date and Time]
-
-**Additional Information:** [Drop down list with options like "High", "Medium", "Low"]
-
-**Additional Information:** [Free field for additional notes]
-
+* **Customer Name:** [Text]
+* **Contact Number:** [Phone Number]
+* **Problem Description:** [Descriptive Text]
+* **Problem Category:** [Drop-down list with options such as "Hardware", "Software", "Network", etc.]
+* **Priority:** [Drop down list with options such as "High", "Medium", "Low"]
+* **Date and Time of the Call:** [Date and Time]
+* **Additional Information:** [Drop down list with options like "High", "Medium", "Low"]
+* **Additional Information:** [Free field for additional notes]
 
 ***Electronic Ticket Creation Output Format:*** 
 
-**Ticket #:** TS-2023-001
-
-**Date of Creation:** August 14, 2023
-
-**Customer:** Customer Name
-
-**Category:** Hardware
-
-**Priority:** High
-
-**Status:** Pending
-
-**Problem Description:** Detailed description of the problem provided by the customer.
-
-**Notes:** Additional information provided by the support agent.
-
- 
+* **Ticket #:** TS-2023-001
+* **Date of Creation:** August 14, 2023
+* **Customer:** Customer Name
+* **Category:** Hardware
+* **Priority:** High
+* **Status:** Pending
+* **Problem Description:** Detailed description of the problem provided by the customer.
+* **Notes:** Additional information provided by the support agent.
 
 **Special Packaging and Fulfillment Instructions for QTA (Quicker Ticket Assistant)**  
 
