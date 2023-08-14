@@ -73,7 +73,7 @@ The QTA (Quicker Ticket Assistant) software is intended to address a number of p
 
   
 
-**Inefficient Ticket Creation: ** Manual data entry for ticket creation consumes valuable support agent time. This manual process is not only prone to errors, but also slows down responsiveness to customers, which affects customer satisfaction and prolongs resolution times.  
+**Inefficient Ticket Creation:** Manual data entry for ticket creation consumes valuable support agent time. This manual process is not only prone to errors, but also slows down responsiveness to customers, which affects customer satisfaction and prolongs resolution times.  
 
   
 
