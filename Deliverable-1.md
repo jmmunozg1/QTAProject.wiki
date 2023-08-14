@@ -138,7 +138,7 @@ Some types of software that may be relevant when developing the project proposed
 **Problem Category:** [Drop-down list with options such as "Hardware", "Software", "Network", etc.]
 **Priority:** [Drop down list with options such as "High", "Medium", "Low"]
 **Date and Time of the Call:** [Date and Time]
- **Additional Information:** [Drop down list with options like "High", "Medium", "Low"]
+**Additional Information:** [Drop down list with options like "High", "Medium", "Low"]
 **Additional Information:** [Free field for additional notes]
 
 
