@@ -42,6 +42,7 @@ It should be noted that the customers of the medical equipment company use the a
 ### 1.3.4 Limitations
 There are several limitations and considerations that need to be taken into account when developing the QTA application:
 
+
 **Quality Requirements:** Reliability and availability are critical to the success of the application. Users rely on the application being available at all times and for the data to be accurate and consistent.
 
 **Criticality of the Request:** Since the system is used to manage technical support calls, any failure in the application could impact the team's ability to timely address customer issues.
@@ -49,6 +50,18 @@ There are several limitations and considerations that need to be taken into acco
 **Security and Protection**: The application will contain sensitive information about customers and technical issues. Strong security measures need to be in place to protect the data from unauthorized access.
 
 **Physical/Mental Considerations:** Users in the technical support team might experience high workloads and periods of stress. The application should be designed in a way that is user-friendly and reduces the possibility of human errors.
+
+**Limitations Due to Control Functions:**
+
+1. **Device Integration:** The software may face limitations in compatibility with certain hardware types, which could restrict its ability to communicate with external devices and systems.
+
+2. **Scalability:** There is a possibility that the software might not handle large volumes of data or devices simultaneously, limiting its ability to scale according to future demands.
+
+3. **Real-time Updates:** Latency constraints due to network or performance issues could limit the software's ability to provide real-time updates and immediate responses.
+
+4. **Platform Compatibility:** Limitations in compatibility with different platforms, such as operating systems or mobile devices, could restrict the software's accessibility and usability across diverse environments.
+
+5. **Regulations and Standards:** The need to comply with specific regulations could limit the software's flexibility and necessitate adaptations to meet safety regulations and industry standards.
 ## 1.4. Definitions
 **QTA:** This is the name of the product is being developed and it means Quicker Ticket Assistant
 # 2. References
