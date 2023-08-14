@@ -2,12 +2,7 @@
 ## 1.1. Purpose
 The main objective of this project is to develop a software product that addresses the critical need of the medical device company "Quidel Ortho" to efficiently record and manage technical support calls received from its customers. Currently, the company lacks a system to document and track these interactions, resulting in inefficiencies and the loss of valuable information. QTA will be a web application designed to automate and streamline the process of managing technical support calls. Our goal is to improve and accelerate customer service through a request management system. 
 ## 1.2. Scope
-QTA is a request management system. This web-based system will log and manage calls received by the technical support line of a medical device company. 
-
-The main objective of this product is to establish an order and record in the flow of calls received by the company so that it can offer its services in an agile and effective way. The development of this system can provide great benefits, such as improved customer service, greater operational efficiency, time and resource savings, follow-up on specific cases, and a useful history for future reference.
-## 1.3. Product Overview
-### 1.3.1. Product Perspective
-The QTA software is a stand-alone application designed specifically for the efficient management of technical support calls in the medical device company. Although the QTA software is a stand-alone product, it interfaces with other elements within the company's larger technical support system.
+QTA is a request management system. This web-based system will register and manage the calls received by the technical support line of a medical products company. What we want to achieve with this product is to establish an order and record in the flow of calls received by the company so that it can offer its services in an agile and efficient way. The development of this system can provide great benefits, such as improved customer service, greater operational efficiency, time and resource savings, tracking of specific cases and a useful history for future consultations.
 
 * **System Interfaces**:
 The QTA software interfaces with enterprise call logging systems and databases to receive information about technical support calls. In addition, it integrates reporting functionality with data analysis systems to provide valuable trend and efficiency information.
