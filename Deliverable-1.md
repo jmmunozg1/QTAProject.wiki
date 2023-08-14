@@ -5,31 +5,31 @@ The main objective of this project is to develop a software product that address
 QTA is a request management system. This web-based system will register and manage the calls received by the technical support line of a medical products company. What we want to achieve with this product is to establish an order and record in the flow of calls received by the company so that it can offer its services in an agile and efficient way. The development of this system can provide great benefits, such as improved customer service, greater operational efficiency, time and resource savings, tracking of specific cases and a useful history for future consultations.
 # 1.3. Product Overview
 ### 1.3.1. Product perspective:
-The QTA software is a stand-alone application designed specifically for the efficient management of technical support calls in the medical device company. Although the QTA software is a stand-alone product, it interfaces with other elements within the company's larger technical support system.
+QTA software is a stand-alone application designed specifically for the effective management of support calls in the medical device enterprise. Although QTA software is a stand-alone product, it interfaces with other elements of the company's broader help desk system.
 
-* **System Interfaces**:
-The QTA software interfaces with enterprise call logging systems and databases to receive information about technical support calls. In addition, it integrates reporting functionality with data analysis systems to provide valuable trend and efficiency information.
+* **System interfaces:** 
+QTA software interfaces with the company's call logging systems and databases to receive information about support calls. 
 
-* **User Interfaces**:
-The users of the QTA software are the members of the technical support team. The user interface provides the ability to log and manage calls, update ticket statuses.
+* **User interfaces:**
+The users of the QTA software are the help desk team members. The user interface allows calls to be logged and managed and ticket status to be updated.
 
-* **Hardware Interfaces**:
-While QTA is primarily a web application, it could interact with network-related hardware and servers on which it runs.
+* **Hardware interfaces:** 
+Although QTA is primarily a web application, it could interact with the hardware related to the network and servers on which it runs.
 
-* **Software Interfaces**:
+* **Software interfaces:** 
 QTA software communicates with enterprise databases to store and retrieve call and ticket information.
 
-* **Communications Interfaces**:
+* **Communications interfaces:** 
 QTA software requires connectivity to the company's internal network to access relevant systems and databases. In addition, users access the application through web browsers, which implies the need for an Internet connection.
 
-* **Memory**:
-The QTA software uses memory to temporarily store user data and details of support calls in process. However, it does not require large amounts of memory, as it relies on accessing data stored in external databases.
+* **Memory:** 
+QTA software uses memory to temporarily store user data and details of ongoing support calls. However, it does not require large amounts of memory, as it relies on accessing data stored in external databases.
 
-* **Operations**:
-QTA software allows users to log calls, generate tickets, update statuses and assign resolutions. The main operations involve ticket management and analytics generation.
+* **Operations:** 
+QTA software allows users to log calls, generate tickets, update statuses and assign resolutions.
 
-* **Site Adequacy Requirements**:
-The QTA application is accessible through web browsers, which means that users must have access to the company's internal network. In addition, the user interface must be compatible with different devices and browsers to ensure usability in various environments.
+* **Site suitability requirements:** 
+The QTA application is accessible through web browsers, which means that users must have access to the company's internal network. In addition, the user interface must be cross-browser compatible to ensure usability in a variety of environments.
 ### 1.3.2 Product Functions
 The main functions of the system are:
 
