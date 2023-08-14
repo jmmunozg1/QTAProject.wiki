@@ -132,7 +132,7 @@ Some types of software that may be relevant when developing the project proposed
 
 ***Support Call Log Entry Form:***
 
-Customer Name:** [Text] 
+**Customer Name:** [Text] 
 **Contact Number:** [Phone Number] 
 **Problem Description:** [Descriptive Text]
 **Problem Category:** [Drop-down list with options such as "Hardware", "Software", "Network", etc.]
