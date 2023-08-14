@@ -35,26 +35,26 @@ QTA software allows users to log calls, generate tickets, update statuses and as
 * Site Adequacy Requirements:
 The QTA application is accessible through web browsers, which means that users must have access to the company's internal network. In addition, the user interface must be compatible with different devices and browsers to ensure usability in various environments.
 ### 1.3.2 Product Functions
-The main functions of the system are
+The main functions of the system are:
 
-**Call Logging:**
+* **Call Logging:**
 Allows users to enter details of technical support calls, including customer information, problem description and category.
 
-**Ticket creation:**
+* **Ticket creation:**
 Automate the creation of electronic tickets from recorded call information. Assign unique tracking numbers to each ticket.
 
-**Ticket management:**
+* **Ticket management:**
 Provide an interface for support agents to view, update and track the progress of assigned tickets. Change the status of tickets and add follow-up notes.
 
 System conditions and restrictions are:
 
-**Secure access:** Access to the system will be protected to ensure information security.
+* **Secure access:** Access to the system will be protected to ensure information security.
 
-**Browser compatibility:** The system shall be compatible with a variety of web browsers.
+* **Browser compatibility:** The system shall be compatible with a variety of web browsers.
 
-**Scalability:** The system shall be able to handle an increasing volume of support calls without reducing performance.
+* **Scalability:** The system shall be able to handle an increasing volume of support calls without reducing performance.
 
-**Availability:** The system shall be available for use during service hours.
+* **Availability:** The system shall be available for use during service hours.
 ### 1.3.3 User Characteristics
 The intended users of the product are members of the technical support team of a medical equipment company. These users have technical knowledge and experience in troubleshooting problems related to the company's medical products. Specific characteristics of these users include:
 
