@@ -4,6 +4,9 @@ The main objective of this project is to develop a software solution called QTA 
 
 QTA will be a web application designed to automate and streamline the process of managing technical support calls. Its goal is to allow technical support staff to easily create electronic tickets for each incoming call. Each ticket will include all call details, such as customer information, problem description, categorization, priority and current status.
 ## 1.2. Scope
+QTA (Quicker Ticket Assitant) is a request management system. This web-based system will log and manage calls received by the technical support line of a medical device company. 
+
+The main objective of this product is to establish an order and record in the flow of calls received by the company so that it can offer its services in an agile and effective way. The development of this system can provide great benefits, such as improved customer service, greater operational efficiency, time and resource savings, follow-up on specific cases, and a useful history for future reference.
 ## 1.3. Product Overview
 ### 1.3.1. Product Perspective
 ### 1.3.2 Product Functions
