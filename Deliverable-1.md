@@ -129,6 +129,30 @@ Some types of software that may be relevant when developing the project proposed
 
 **Jira Service Management:** An IT service management and customer support solution that enables ticket creation, tracking and resolution. Could provide examples of how to efficiently manage tickets and their tracking.  
 
+***Support Call Log Entry Form:*** [Text].
+
+**Customer Name:** [Text]
+Contact Number:** [Phone Number] **Problem Description: [Descriptive Text] **Problem Description: [Descriptive Text] **Support Call Log Entry Form
+Problem Description:** [Descriptive Text] **Problem Category:** [Drop down list] **Problem Category:** [Drop down list
+**Problem Category:** [Drop-down list with options such as "Hardware", "Software", "Network", etc.] **Priority:** [Drop-down list with options such as "Hardware", "Software", "Network", etc.]
+**Priority:** [Drop down list with options like "High", "Medium", "Low"]
+**Date and Time of the Call:** [Date and Time] [Date and Time] [Date and Time] [Date and Time] [Date and Time] [Date and Time] [Date and Time
+Additional Information:** [Free field for additional notes] **Outbound Format for Ticket Creation
+
+
+***Electronic Ticket Creation Output Format:*** [Free field for additional notes] ***Ticket #: TS-2023-001
+
+**Ticket #:** TS-2023-001
+**Creation Date:** August 14, 2023.
+**Customer:** Customer Name
+**Category:** Hardware
+**Priority:** High
+**Status:** Pending
+**Description of Problem:** Detailed description of the problem provided by the customer.
+**Notes:** Additional information provided by the support agent.
+
+Translated with www.DeepL.com/Translator (free version)
+
  
 
 **Special Packaging and Fulfillment Instructions for QTA (Quicker Ticket Assistant)**  
