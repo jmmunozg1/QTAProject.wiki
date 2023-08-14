@@ -77,59 +77,60 @@ The QTA (Quicker Ticket Assistant) software is intended to address a number of p
 
   
 
-**Ticket Tracking Difficulty: **Manually tracking tickets and their current status is a cumbersome process. Support agents must search and update information in multiple locations, which increases the likelihood of errors and delays in problem resolution.  
+**Ticket Tracking Difficulty:**Manually tracking tickets and their current status is a cumbersome process. Support agents must search and update information in multiple locations, which increases the likelihood of errors and delays in problem resolution.  
 
   
 
-**Loss of Valuable Information: **The lack of a centralized management system usually results in the occasional loss of important information about customer problems and the solutions provided. This not only compromises the quality of service, but also impedes the ability to analyze and learn from past incidents.  
+**Loss of Valuable Information:**The lack of a centralized management system usually results in the occasional loss of important information about customer problems and the solutions provided. This not only compromises the quality of service, but also impedes the ability to analyze and learn from past incidents.  
 
   
 
-**Need for Fast and Effective Resolution: **In the medical device arena, speed and efficiency in problem resolution are critical. Unresolved or delayed problems can have a negative impact on patient health and customer confidence in the company's products.  
+**Need for Fast and Effective Resolution:**In the medical device arena, speed and efficiency in problem resolution are critical. Unresolved or delayed problems can have a negative impact on patient health and customer confidence in the company's products.  
 
   
 
 QTA software aims to address these issues by automating and significantly improving the support ticket management process. By centralizing documentation, streamlining ticket creation and tracking, and providing a complete view of support interactions, the software is expected to solve these challenges and lead to an overall improvement in efficiency, service quality and customer satisfaction.  
 
- Some types of software that may be relevant when developing the project proposed in this paper are:  
+Some types of software that may be relevant when developing the project proposed in this paper are:  
 
   
 
-**Zendesk: **This is a popular ticket management software that is widely used for customer support. It provides functionality for logging, managing and tracking support tickets. It could serve as a reference for ticket creation and ticket management functions.  
+**Zendesk:**This is a popular ticket management software that is widely used for customer support. It provides functionality for logging, managing and tracking support tickets. It could serve as a reference for ticket creation and ticket management functions.  
 
   
 
-**Jira Service Management: **An IT service management and customer support solution that enables ticket creation, tracking and resolution. Could provide examples of how to efficiently manage tickets and their tracking.  
+**Jira Service Management:**An IT service management and customer support solution that enables ticket creation, tracking and resolution. Could provide examples of how to efficiently manage tickets and their tracking.  
 
  
 
-**Special Packaging and Fulfillment Instructions for QTA (Quicker Ticket Assistant) **  
+**Special Packaging and Fulfillment Instructions for QTA (Quicker Ticket Assistant)**  
 
   
 
-**Authentication and Authorization: ** QTA must implement a robust authentication system and user roles to ensure that only authorized users have access to specific functions and data.  
+**Authentication and Authorization:** QTA must implement a robust authentication system and user roles to ensure that only authorized users have access to specific functions and data.  
 
   
 
-***Export and Legal Compliance: *** 
+***Export and Legal Compliance:*** 
 
-**Local and International Regulatory Compliance: **Prior to any implementation in new environments or jurisdictions, a review should be conducted to ensure that the software complies with relevant local and international regulations in terms of data privacy, cyber security and export.  
-
-  
-
-***Initial Configuration and Loading:  *** 
-
-**Database: **Prior to implementation, a suitable database must be configured to store ticket information and customer information. A configuration guide will be provided to establish the necessary tables and relationships.  
+**Local and International Regulatory Compliance:**Prior to any implementation in new environments or jurisdictions, a review should be conducted to ensure that the software complies with relevant local and international regulations in terms of data privacy, cyber security and export.  
 
   
 
-**Server Configuration: **It must be ensured that the servers on which QTA will be installed meet the operating system and hardware requirements. Detailed installation and configuration instructions will be provided in a separate document.  
+***Initial Configuration and Loading:*** 
+
+**Database:**Prior to implementation, a suitable database must be configured to store ticket information and customer information. A configuration guide will be provided to establish the necessary tables and relationships.  
 
   
 
-***Access Restrictions: *** 
+**Server Configuration:**It must be ensured that the servers on which QTA will be installed meet the operating system and hardware requirements. Detailed installation and configuration instructions will be provided in a separate document.  
 
-**Roles and Permissions: **The system must allow the assignment of specific roles and permissions for different users. Administrators must be able to configure and manage these roles according to defined access policies. 
+  
+
+***Access Restrictions:*** 
+
+**Roles and Permissions:**The system must allow the assignment of specific roles and permissions for different users. Administrators must be able to configure and manage these roles according to defined access policies. 
+
 # 3. Specific Requirements
 ## 3.1. External Interfaces
 ## 3.2. Functions
