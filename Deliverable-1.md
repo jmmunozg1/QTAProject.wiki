@@ -4,7 +4,7 @@ The main objective of this project is to develop a software product that address
 ## 1.2. Scope
 QTA is a request management system. This web-based system will register and manage the calls received by the technical support line of a medical products company. What we want to achieve with this product is to establish an order and record in the flow of calls received by the company so that it can offer its services in an agile and efficient way. The development of this system can provide great benefits, such as improved customer service, greater operational efficiency, time and resource savings, tracking of specific cases and a useful history for future consultations.
 # 1.3. Product Overview
-## 1.3.1. Product perspective:
+### 1.3.1. Product perspective:
 
 * **System Interfaces**:
 The QTA software interfaces with enterprise call logging systems and databases to receive information about technical support calls. In addition, it integrates reporting functionality with data analysis systems to provide valuable trend and efficiency information.
