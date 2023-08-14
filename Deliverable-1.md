@@ -40,6 +40,15 @@ The intended users of the product are members of the technical support team of a
 
 It should be noted that the customers of the medical equipment company use the application indirectly as they provide the information and the tickets generated are directed to them.
 ### 1.3.4 Limitations
+There are several limitations and considerations that need to be taken into account when developing the QTA application:
+
+**Quality Requirements:** Reliability and availability are critical to the success of the application. Users rely on the application being available at all times and for the data to be accurate and consistent.
+
+**Criticality of the Request:** Since the system is used to manage technical support calls, any failure in the application could impact the team's ability to timely address customer issues.
+
+**Security and Protection**: The application will contain sensitive information about customers and technical issues. Strong security measures need to be in place to protect the data from unauthorized access.
+
+**Physical/Mental Considerations:** Users in the technical support team might experience high workloads and periods of stress. The application should be designed in a way that is user-friendly and reduces the possibility of human errors.
 ## 1.4. Definitions
 **QTA:** This is the name of the product is being developed and it means Quicker Ticket Assistant
 # 2. References
