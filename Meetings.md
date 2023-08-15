@@ -16,7 +16,7 @@
 
 **Meeting Duration:** 2 hours 30 minutes
 
-**Progress:** During this meeting we were able to complete the references and specific requirements.
+**Progress:** During this meeting we were able to complete the scope, references and specific requirements of our project.
 
 **Tasks:** Pending to make the video and plan the pitch
 
