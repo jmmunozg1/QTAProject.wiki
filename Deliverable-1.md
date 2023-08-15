@@ -135,7 +135,7 @@ Pending
 * **Notes:** 
 Additional information provided by the support agent.
 
-Some types of software that may be relevant when developing the project proposed in this paper are:
+It is important to mention some software products that are related to our objective, because they provide background and support information to the readers:
 
 * **Zendesk:** This is a popular ticket management software that is widely used for customer support. It provides functionality for logging, managing and tracking support tickets. It could serve as a reference for ticket creation and ticket management functions.
 
