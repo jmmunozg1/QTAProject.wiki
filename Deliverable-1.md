@@ -135,6 +135,12 @@ Pending
 * **Notes:** 
 Additional information provided by the support agent.
 
+Some types of software that may be relevant when developing the project proposed in this paper are:
+
+* **Zendesk:** This is a popular ticket management software that is widely used for customer support. It provides functionality for logging, managing and tracking support tickets. It could serve as a reference for ticket creation and ticket management functions.
+
+* **Jira Service Management:** An IT service management and customer support solution that enables ticket creation, tracking and resolution. Could provide examples of how to efficiently manage tickets and their tracking.
+
 The QTA software is intended to address a number of problems currently faced by Quidel Ortho regarding the management of technical support calls. These issues are described in detail below:  
 
 * **Lack of Centralization and Consistency in Documentation:** The absence of a centralized system for documenting calls makes it difficult to identify trends, make informed decisions, and efficiently resolve recurring issues. 
@@ -147,13 +153,7 @@ The QTA software is intended to address a number of problems currently faced by 
 
 * **Need for Fast and Effective Resolution:** In the medical device arena, speed and efficiency in problem resolution are critical. Unresolved or delayed problems can have a negative impact on patient health and customer confidence in the company's products.  
 
-Some types of software that may be relevant when developing the project proposed in this paper are:  
-
-* **Zendesk:** This is a popular ticket management software that is widely used for customer support. It provides functionality for logging, managing and tracking support tickets. It could serve as a reference for ticket creation and ticket management functions.  
-
-* **Jira Service Management:** An IT service management and customer support solution that enables ticket creation, tracking and resolution. Could provide examples of how to efficiently manage tickets and their tracking.  
-
-* **Special Packaging and Fulfillment Instructions for QTA**  
+**Special Packaging and Fulfillment Instructions for QTA**  
 
 * **Authentication and Authorization:** QTA must implement a robust authentication system and user roles to ensure that only authorized users have access to specific functions and data.  
 
