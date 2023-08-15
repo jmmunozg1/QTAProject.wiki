@@ -95,25 +95,55 @@ The need to comply with specific regulations could limit the flexibility of the 
 ## 1.4. Definitions
 **QTA:** This is the name of the product is being developed and it means Quicker Ticket Assistant
 # 2. References
+Samples of inputs and outputs formats:
+
+Support Call Log Input Form:
+
+* **Customer Name:** 
+[Text]
+* **Contact Number:** 
+[Phone Number]
+* **Problem Description:** 
+[Descriptive Text]
+* **Problem Category:** 
+[Drop-down list with options such as "Hardware", "Software", "Network", etc.]
+* **Priority:** 
+[Drop down list with options such as "High", "Medium", "Low"]
+* **Status:**
+[Drop down list with options such as "New", "Pending", "Completed"]
+* **Date and Time of the Call:** 
+[Date and Time]
+* **Additional Information:** 
+[Free field for additional notes]
+
+Electronic Ticket Creation Output Format:
+
+* **Ticket #:** 
+TS-2023-001
+* **Date of Creation:** 
+August 14, 2023
+* **Customer:** 
+Customer Name
+* **Description:** 
+Detailed description of the problem provided by the customer.
+* **Category:** 
+Hardware
+* **Priority:** 
+High
+* **Status:** 
+Pending
+* **Notes:** 
+Additional information provided by the support agent.
+
 The QTA software is intended to address a number of problems currently faced by Quidel Ortho regarding the management of technical support calls. These issues are described in detail below:  
 
-  
+* **Lack of Centralization and Consistency in Documentation:** The absence of a centralized system for documenting calls makes it difficult to identify trends, make informed decisions, and efficiently resolve recurring issues. 
 
-* **Lack of Centralization and Consistency in Documentation:** The absence of a centralized system for documenting calls makes it difficult to identify trends, make informed decisions, and efficiently resolve recurring issues.  
-
-  
-
-* **Inefficient Ticket Creation:** Manual data entry for ticket creation consumes valuable support agent time. This manual process is not only prone to errors, but also slows down responsiveness to customers, which affects customer satisfaction and prolongs resolution times.  
-
-  
-
+* **Inefficient Ticket Creation:** Manual data entry for ticket creation consumes valuable support agent time. This manual process is not only prone to errors, but also slows down responsiveness to customers, which affects customer satisfaction and prolongs resolution times. 
+ 
 * **Ticket Tracking Difficulty:** Manually tracking tickets and their current status is a cumbersome process. Support agents must search and update information in multiple locations, which increases the likelihood of errors and delays in problem resolution.  
 
-  
-
 * **Loss of Valuable Information:** The lack of a centralized management system usually results in the occasional loss of important information about customer problems and the solutions provided. This not only compromises the quality of service, but also impedes the ability to analyze and learn from past incidents.  
-
-  
 
 * **Need for Fast and Effective Resolution:** In the medical device arena, speed and efficiency in problem resolution are critical. Unresolved or delayed problems can have a negative impact on patient health and customer confidence in the company's products.  
 
