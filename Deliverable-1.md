@@ -52,17 +52,18 @@ System conditions and restrictions are:
 
 * **Availability:** The system shall be available for use during service hours.
 ### 1.3.3 User Characteristics
-The intended users of the product are members of the technical support team of a medical equipment company. These users have technical knowledge and experience in troubleshooting problems related to the company's medical products. Specific characteristics of these users include:
+The intended users of the product are members of the company's technical support team, which is comprised of call center agents, support engineers and supervisors. These users have technical knowledge and experience in troubleshooting problems related to the company's medical products. Specific characteristics of these users include:
 
-* **Technical expertise:** Technical support team users have experience in diagnosing and resolving technical problems in medical devices.
+* **Technical Expertise:** 
+Technical support team users have experience in diagnosing and resolving technical problems in medical products.
 
-* **Technical expertise:** Familiarity with medical and technical support terminology, enabling them to understand and appropriately address reported problems.
+* **Technology proficiency:** 
+Highly proficient in the use of computer applications and technical tools.
 
-* **Technology proficiency:** Highly skilled in the use of computer applications and technical tools.
+* **High workload:** 
+They manage a heavy workload and must be efficient in managing multiple support tickets.
 
-* **High workload:** They manage a heavy workload and need to be efficient in handling multiple support tickets.
-
-It should be noted that the customers of the medical equipment company use the application indirectly as they provide the information and the tickets generated are directed to them.
+It should be noted that the company's customers use the application indirectly, as they provide the information and the generated tickets are directed to them.
 ### 1.3.4 Limitations
 There are several limitations and considerations that need to be taken into account when developing the QTA application:
 
