@@ -201,6 +201,15 @@ Special Packaging and Fulfillment Instructions for QTA:
 19. The software must have the ability to automatically prioritise tickets based on the category and urgency of the problem.
 20. The system should allow users to attach relevant files, such as screenshots or documents, when logging a support call to provide additional information about the problem.
 ## 3.3. Usability Requirements
+- Efficient Navigation: The system should allow users to access any function in no more than three clicks, ensuring fast and efficient navigation at all times.
+
+- Clarity of Interface: Options and actions in the interface should be clearly labelled and easily understandable to users, avoiding ambiguous technical terms.
+
+- Visual Feedback: The system should provide immediate visual feedback after users perform an action, such as confirmation that a ticket has been updated.
+
+- Multi-screen adaptability: The interface should be responsive and adaptable to different screen sizes, ensuring that users have a consistent experience on devices of different dimensions.
+
+- Design Consistency: The system interface should follow a consistent design and visual style across all screens and elements, ensuring a uniform and recognisable user experience at all times.
 ## 3.4. Performance Requirements
 ## 3.5. Logical Database Requirements
 ## 3.6. Design Constrains
