@@ -161,7 +161,7 @@ In the medical device arena, speed and efficiency in problem resolution are crit
 * **Disorganization in request management:** 
 The absence of a management system could lead to disorder in prioritizing and resolving problems. 
 
-**Special Packaging and Fulfillment Instructions for QTA**  
+Special Packaging and Fulfillment Instructions for QTA:  
 
 ***Export and Legal Compliance:*** 
 
