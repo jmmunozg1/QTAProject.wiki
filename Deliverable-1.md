@@ -141,21 +141,27 @@ It is important to mention some software products that are related to our object
 
 * **Jira Service Management:** An IT service management and customer support solution that enables ticket creation, tracking and resolution. Could provide examples of how to efficiently manage tickets and their tracking.
 
-The QTA software is intended to address a number of problems currently faced by Quidel Ortho regarding the management of technical support calls. These issues are described in detail below:  
+The QTA software is intended to solve a number of problems currently faced by the company "Quidel Ortho" in relation to the management of technical assistance calls. These problems are described in detail below:
 
-* **Lack of Centralization and Consistency in Documentation:** The absence of a centralized system for documenting calls makes it difficult to identify trends, make informed decisions, and efficiently resolve recurring issues. 
+* **Lack of documentation:** 
+The absence of a centralized system for documenting calls makes it difficult to identify trends, make informed decisions and efficiently resolve recurring issues.
 
-* **Inefficient Ticket Creation:** Manual data entry for ticket creation consumes valuable support agent time. This manual process is not only prone to errors, but also slows down responsiveness to customers, which affects customer satisfaction and prolongs resolution times. 
- 
-* **Ticket Tracking Difficulty:** Manually tracking tickets and their current status is a cumbersome process. Support agents must search and update information in multiple locations, which increases the likelihood of errors and delays in problem resolution.  
+* **Inefficient ticket creation:** 
+Manual data entry for ticket creation consumes valuable support agent time. This manual process is not only error-prone, but also slows down responsiveness to customers, affecting customer satisfaction and prolonging resolution times.
 
-* **Loss of Valuable Information:** The lack of a centralized management system usually results in the occasional loss of important information about customer problems and the solutions provided. This not only compromises the quality of service, but also impedes the ability to analyze and learn from past incidents.  
+* **Ticket tracking difficulty:** 
+Manually tracking tickets and their current status is a cumbersome process. Support agents must search for and update information, which increases the likelihood of errors and delays in problem resolution.
 
-* **Need for Fast and Effective Resolution:** In the medical device arena, speed and efficiency in problem resolution are critical. Unresolved or delayed problems can have a negative impact on patient health and customer confidence in the company's products.  
+* **Loss of valuable information:** 
+The lack of a centralized management system often results in the occasional loss of important information about customer problems and solutions provided. This not only compromises the quality of service, but also prevents analysis and learning from past incidents.
+
+* **Need for fast and efficient resolution:** 
+In the medical device arena, speed and efficiency in problem resolution are critical. Unresolved or delayed issues can negatively impact patient health and customer confidence in the company's products.
+
+* **Disorganization in request management:** 
+The absence of a management system could lead to disorder in prioritizing and resolving problems. 
 
 **Special Packaging and Fulfillment Instructions for QTA**  
-
-* **Authentication and Authorization:** QTA must implement a robust authentication system and user roles to ensure that only authorized users have access to specific functions and data.  
 
 ***Export and Legal Compliance:*** 
 
