@@ -180,6 +180,26 @@ Special Packaging and Fulfillment Instructions for QTA:
 # 3. Specific Requirements
 ## 3.1. External Interfaces
 ## 3.2. Functions
+1. El software debe permitir a los usuarios registrar nuevas llamadas de soporte técnico con información detallada, como el nombre del cliente y la descripción del problema.
+2. El sistema debe generar automáticamente un número de seguimiento único para cada llamada registrada.
+3. Los agentes de soporte técnico deben poder acceder a una lista de tickets asignados a ellos junto con su estado actual.
+4. El software debe permitir a los usuarios actualizar el estado de los tickets, incluyendo opciones como "En Progreso", "Resuelto" y "Pendiente".
+5. Los usuarios autorizados deben poder asignar y reasignar tickets a diferentes miembros del equipo de soporte.
+6. El sistema debe permitir a los agentes agregar notas y soluciones implementadas en cada ticket para su futura referencia.
+7. Los usuarios deben poder buscar y filtrar tickets por categoría, estado, número de seguimiento y otros criterios relevantes.
+8. El software debe generar informes periódicos que muestren métricas clave, como el tiempo promedio de resolución y la carga de trabajo del equipo.
+9. Se debe proporcionar una función de exportación para permitir a los usuarios descargar informes en formatos compatibles, como CSV, JSON, etc.
+10. El sistema debe enviar notificaciones automáticas a los usuarios cuando se les asigne un nuevo ticket o cuando haya actualizaciones en los tickets existentes.
+11. Los agentes deben poder crear y utilizar plantillas de respuestas predefinidas para agilizar la comunicación con los clientes.
+12. El software debe proporcionar una interfaz intuitiva que permita a los usuarios ver y actualizar la información del cliente asociada con cada ticket.
+13. Los usuarios deben poder editar los detalles de un ticket después de haber sido creado, siempre que estén autorizados.
+14. El sistema debe rastrear y mostrar un historial de cambios y actualizaciones realizados en cada ticket para fines de auditoría.
+15. Los usuarios deben poder acceder a la aplicación a través de navegadores web en dispositivos móviles, garantizando una experiencia de usuario consistente.
+16. El software debe tener un proceso de recuperación de contraseña seguro para permitir a los usuarios restablecer sus contraseñas en caso de olvido.
+17. Los administradores deben poder gestionar cuentas de usuarios, asignar roles y permisos, y desactivar cuentas según sea necesario.
+18. El sistema debe funcionar en diferentes navegadores web populares, garantizando la accesibilidad desde diversas plataformas.
+19. El software debe tener la capacidad de priorizar automáticamente los tickets en función de la categoría y la urgencia del problema.
+20. El sistema debe permitir a los usuarios adjuntar archivos relevantes, como capturas de pantalla o documentos, al registrar una llamada de soporte técnico para proporcionar información adicional sobre el problema.
 ## 3.3. Usability Requirements
 ## 3.4. Performance Requirements
 ## 3.5. Logical Database Requirements
