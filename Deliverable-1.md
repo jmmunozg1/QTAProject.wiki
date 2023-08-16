@@ -180,26 +180,45 @@ Special Packaging and Fulfillment Instructions for QTA:
 # 3. Specific Requirements
 ## 3.1. External Interfaces
 ## 3.2. Functions
-FR01: The system shall allow users to create tickets with detailed information, such as customer name, problem description, date, priority, status and category.
-FR02: The system shall automatically generate a unique tracking number for each ticket.
-FR03: The user shall be able to access a list of assigned tickets.
-FR04: The system shall allow users to update the status of tickets, including options such as "In progress", "Resolved" and "Pending".
-FR05: If the user is authorized, the system must allow the user to assign and reassign tickets to different members of the support team.
-FR06: The system should allow users to add notes and implemented solutions to each ticket for future reference.
-FR07: The user should be able to search and filter tickets by category, status, tracking number and priority.
-FR08: If a statistics section is included, the system should be able to generate periodic reports showing metrics such as average resolution time and team workload.
-FR09: If the "Export Report" function is implemented, the system shall allow the user to download reports in supported formats, such as CSV or JSON.
-FR10: The system should send automatic notifications to users when a new ticket is assigned to them or when there are updates to existing tickets.
-FR11: The user shall be able to use predefined response templates to streamline communication with customers.
-FR12: The system could have the ability to connect to communication tools, such as e-mail or live chat.
-FR13: The system must allow the user to edit the details of a ticket already created.
-FR14: The system shall be able to track and display a history of changes and updates made to each ticket.
-FR15: The user shall be able to access the application through different web browsers, such as Google Chrome, Microsoft Edge and Firefox.
-FR16: In case the user has forgotten his/her password, the system must allow the user to reset it.
-FR17: The system must allow administrators to manage user accounts, assign roles and permissions, and disable accounts as needed.
-FR18: After the user creates a ticket, the system must assign a counter to the ticket that changes color according to the elapsed time.
-FR19: The system must have the ability to display tickets based on the category and priority of each ticket.
-FR20: The system should allow users to attach relevant files, such as screenshots or documents.
+**FR01:** 
+The system shall allow users to create tickets with detailed information, such as customer name, problem description, date, priority, status and category.
+**FR02:** 
+The system shall automatically generate a unique tracking number for each ticket.
+**FR03:** 
+The user shall be able to access a list of assigned tickets.
+**FR04:** 
+The system shall allow users to update the status of tickets, including options such as "In progress", "Resolved" and "Pending".
+**FR05:** 
+If the user is authorized, the system must allow the user to assign and reassign tickets to different members of the support team.
+**FR06:** 
+The system should allow users to add notes and implemented solutions to each ticket for future reference.
+**FR07:** 
+The user should be able to search and filter tickets by category, status, tracking number and priority.
+**FR08:** If a statistics section is included, the system should be able to generate periodic reports showing metrics such as average resolution time and team workload.
+**FR09:** 
+If the "Export Report" function is implemented, the system shall allow the user to download reports in supported formats, such as CSV or JSON.
+**FR10:** 
+The system should send automatic notifications to users when a new ticket is assigned to them or when there are updates to existing tickets.
+**FR11:** 
+The user shall be able to use predefined response templates to streamline communication with customers.
+**FR12:** 
+The system could have the ability to connect to communication tools, such as e-mail or live chat.
+**FR13:** 
+The system must allow the user to edit the details of a ticket already created.
+**FR14:** 
+The system shall be able to track and display a history of changes and updates made to each ticket.
+**FR15:** 
+The user shall be able to access the application through different web browsers, such as Google Chrome, Microsoft Edge and Firefox.
+**FR16:** 
+In case the user has forgotten his/her password, the system must allow the user to reset it.
+**FR17:** 
+The system must allow administrators to manage user accounts, assign roles and permissions, and disable accounts as needed.
+**FR18:** 
+After the user creates a ticket, the system must assign a counter to the ticket that changes color according to the elapsed time.
+**FR19:** 
+The system must have the ability to display tickets based on the category and priority of each ticket.
+**FR20:** 
+The system should allow users to attach relevant files, such as screenshots or documents.
 ## 3.3. Usability Requirements
 - Efficient Navigation: The system should allow users to access any function in no more than three clicks, ensuring fast and efficient navigation at all times.
 
