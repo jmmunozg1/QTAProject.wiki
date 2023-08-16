@@ -231,40 +231,40 @@ c) During peak load conditions, the system must be able to handle at least 50 su
 ## 3.5. Logical Database Requirements
 ***Types of information used by various functions:***
 
-Support call details, including customer name, contact number, problem description and problem category, should be stored in the database.
+* Support call details, including customer name, contact number, problem description and problem category, should be stored in the database.
 
 
 ***Frequency of use:***
 
-Support call details should be entered into the database each time a customer places a call.
+* Support call details should be entered into the database each time a customer places a call.
 
 
 ***Access Capabilities:***
 
-Users with "Administrator" roles must have full access to all system functions and data.
+* Users with "Administrator" roles must have full access to all system functions and data.
 
-Users with "Support Agent" roles should only be able to view and update tickets assigned to them.
+* Users with "Support Agent" roles should only be able to view and update tickets assigned to them.
 
 
 ***Data entities and their relationships:***
 
-The "Ticket" entity must be related to the "Customer" entity to maintain a record of each customer's support requests.
+* The "Ticket" entity must be related to the "Customer" entity to maintain a record of each customer's support requests.
 
-The "Support Agent" entity must be related to the "Tickets" entity to assign tickets to specific agents and track their activity.
+* The "Support Agent" entity must be related to the "Tickets" entity to assign tickets to specific agents and track their activity.
 
 
 ***Completeness constraints:***
 
-Required fields, such as customer name and problem description, must not be empty when entering a new support call into the database.
+* Required fields, such as customer name and problem description, must not be empty when entering a new support call into the database.
 
-Ticket statuses can only be "New", "In Progress", "Completed" or "Pending", and values other than these are not allowed.
+* Ticket statuses can only be "New", "In Progress", "Completed" or "Pending", and values other than these are not allowed.
 
 
 ***Data Retention Requirements:***
 
-Support call and ticket records must be retained in the database for at least 5 years to meet potential regulatory requirements.
+* Support call and ticket records must be retained in the database for at least 5 years to meet potential regulatory requirements.
 
-Records of user activity and changes made to tickets must be maintained in case of future issues.
+* Records of user activity and changes made to tickets must be maintained in case of future issues.
 
 
 ## 3.6. Design Constrains
