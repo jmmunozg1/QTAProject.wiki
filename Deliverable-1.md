@@ -221,6 +221,7 @@ b) The system must be able to handle at least 20 concurrent users.
 
 c) The system must be able to handle a database with up to 1000 support call and ticket records.
 
+
 ***Dynamic Performance Requirements:***
 
 a) The system must be capable of processing at least 20 transactions (ticket creation and update) per minute during peak demand hours.
