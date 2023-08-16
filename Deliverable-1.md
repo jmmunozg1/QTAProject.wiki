@@ -216,12 +216,15 @@ Special Packaging and Fulfillment Instructions for QTA:
 ***Static Performance Requirements:***
 
 (a) The system must be capable of supporting a minimum of 10 terminals concurrently.
+
 b) The system must be able to handle at least 20 concurrent users.
+
 c) The system must be able to handle a database with up to 1000 support call and ticket records.
 
 ***Dynamic Performance Requirements:***
 
 a) The system must be capable of processing at least 20 transactions (ticket creation and update) per minute during peak demand hours.
+
 c) During peak load conditions, the system must be able to handle at least 50 support calls and generate tickets in one hour.
 
 ## 3.5. Logical Database Requirements
