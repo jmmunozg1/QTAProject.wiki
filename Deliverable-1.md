@@ -313,3 +313,4 @@ Under peak load conditions, the system must be able to handle at least 100 suppo
 
 
 ## 3.6. Design Constrains
+The only design restrictions are the use of django and for the creation of the server and the development of the application as such.
