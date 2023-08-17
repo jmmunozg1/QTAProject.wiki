@@ -179,40 +179,41 @@ Special Packaging and Fulfillment Instructions for QTA:
 
 # 3. Specific Requirements
 ## 3.1. External Interfaces
+The system could be integrated with external real-time communication interfaces, such as the WebSocket API. 
 ## 3.2. Functions
-**FR01:** 
+**FR01:Creation of tickets** 
 The system shall allow users to create tickets with detailed information, such as customer name, problem description, date, priority, status and category.
 
-**FR02:** 
+**FR02:Identifier assignment** 
 The system shall automatically generate a unique tracking number for each ticket.
 
-**FR03:** 
+**FR03:Status update** 
 The user shall be able to access a list of assigned tickets.
 
-**FR04:** 
+**FR04:Ticket editing** 
 The system shall allow users to update the status of tickets, including options such as "In progress", "Resolved" and "Pending".
 
-**FR05:** 
+**FR05:Ticket template** 
 If the user is authorized, the system must allow the user to assign and reassign tickets to different members of the support team.
 
-**FR06:** 
+**FR06:Category and priority display** 
 The system should allow users to add notes and implemented solutions to each ticket for future reference.
 
-**FR07:** 
+**FR07:Search and filtering** 
 The user should be able to search and filter tickets by category, status, tracking number and priority.
 
-**FR08:** If a statistics section is included, the system should be able to generate periodic reports showing metrics such as average resolution time and team workload.
+**FR08:Export reports** If a statistics section is included, the system should be able to generate periodic reports showing metrics such as average resolution time and team workload.
 
-**FR09:** 
+**FR09:Timer** 
 If the "Export Report" function is implemented, the system shall allow the user to download reports in supported formats, such as CSV or JSON.
 
-**FR10:** 
+**FR10:History** 
 The system should send automatic notifications to users when a new ticket is assigned to them or when there are updates to existing tickets.
 
-**FR11:** 
+**FR11:Ticket assignment and reassignment** 
 The user shall be able to use predefined response templates to streamline communication with customers.
 
-**FR12:** 
+**FR12:Notifications** 
 The system could have the ability to connect to communication tools, such as e-mail or live chat.
 
 **FR13:** 
