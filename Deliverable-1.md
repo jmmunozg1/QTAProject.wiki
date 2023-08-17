@@ -181,10 +181,10 @@ Special Packaging and Fulfillment Instructions for QTA:
 ## 3.1. External Interfaces
 The system could be integrated with external real-time communication interfaces, such as the WebSocket API. 
 ## 3.2. Functions
-**FR01 - Creation of tickets:** 
+###**FR01 - Creation of tickets:** 
 The system shall allow users to create tickets with detailed information, such as customer name, problem description, date, priority, status and category.
 
-**FR02 - Identifier assignment:** 
+###**FR02 - Identifier assignment:** 
 The system shall automatically generate a unique tracking number for each ticket.
 
 **FR03 - Status update:** 
