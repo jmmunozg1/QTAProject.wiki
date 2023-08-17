@@ -230,12 +230,17 @@ The user shall be able to access the application through different web browsers,
 In case the user has forgotten his/her password, the system must allow the user to reset it.
 
 **FR17: Administrator permissions** 
+
 The system must allow administrators to manage user accounts, assign roles and permissions, and disable accounts as needed.
 
-**FR18: ** 
+**FR18: Statistics generation** 
+
+If a statistics section is included, the system should be able to generate periodic reports showing metrics such as average resolution time and team workload.
 
 
-**FR19:** 
+**FR19: Communication channels**
+
+The system could have the ability to connect to communication tools, such as e-mail or live chat. 
 
 
 **FR20: Import files** 
