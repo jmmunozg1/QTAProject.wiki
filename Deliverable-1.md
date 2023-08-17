@@ -239,15 +239,18 @@ The system must have the ability to display tickets based on the category and pr
 **FR20:** 
 The system should allow users to attach relevant files, such as screenshots or documents.
 ## 3.3. Usability Requirements
-- Efficient Navigation: The system should allow users to access any function in no more than three clicks, ensuring fast and efficient navigation at all times.
+**UR01:** The system must allow users to access any function in no more than three clicks, ensuring fast and efficient navigation at all times.
 
-- Clarity of Interface: Options and actions in the interface should be clearly labelled and easily understandable to users, avoiding ambiguous technical terms.
+**UR02:** 
+Interface options and actions must be clearly labelled and easily understandable to users, avoiding ambiguous technical terms.
 
-- Visual Feedback: The system should provide immediate visual feedback after users perform an action, such as confirmation that a ticket has been updated.
+**UR03:** 
+The system should provide immediate visual feedback after users perform an action, such as confirmation that a ticket has been updated.
 
-- Multi-screen adaptability: The interface should be responsive and adaptable to different screen sizes, ensuring that users have a consistent experience on devices of different dimensions.
+**UR04:** The interface should be responsive and adaptable to different screen sizes, ensuring that users have a consistent experience on devices of different dimensions.
 
-- Design Consistency: The system interface should follow a consistent design and visual style across all screens and elements, ensuring a uniform and recognisable user experience at all times.
+**UR05:** 
+The system interface should follow a consistent design and visual style across all screens and elements, ensuring a uniform and recognisable user experience at all times.
 
 ## 3.4. Performance Requirements
 
