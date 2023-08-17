@@ -181,69 +181,64 @@ Special Packaging and Fulfillment Instructions for QTA:
 ## 3.1. External Interfaces
 The system could be integrated with external real-time communication interfaces, such as the WebSocket API. 
 ## 3.2. Functions
-**FR01: Creation of tickets** 
+**FR01 - Creation of tickets:** 
 The system shall allow users to create tickets with detailed information, such as customer name, problem description, date, priority, status and category.
 
-**FR02: Identifier assignment** 
+**FR02 - Identifier assignment:** 
 The system shall automatically generate a unique tracking number for each ticket.
 
-**FR03: Status update** 
+**FR03 - Status update:** 
 The system shall allow users to update the status of tickets, including options such as "In progress", "Resolved" and "Pending".
 
-**FR04: Ticket editing** 
+**FR04 - Ticket editing:** 
 The system shall allow the user to edit the details of a ticket already created.
 
-**FR05: Ticket template** 
+**FR05 - Ticket template:** 
 The user should be able to use pre-defined response templates to streamline communication with customers
 
-**FR06: Category and priority display** 
+**FR06 - Category and priority display:** 
 The system shall have the ability to display tickets according to ticket category and priority.
 
-**FR07: Search and filtering** 
+**FR07 - Search and filtering:** 
 The user should be able to search and filter tickets by category, status, tracking number and priority.
 
-**FR08: Export reports** 
+**FR08 - Export reports:** 
 If the "Export Report" function is implemented, the system shall allow the user to download reports in supported formats, such as CSV or JSON.
 
-**FR09: Timer** 
+**FR09 - Timer:** 
 After the user creates a ticket, the system must assign a counter to the ticket that changes color according to the elapsed time.
 
-**FR10: History** 
+**FR10 - History:** 
 The system shall be able to track and display a history of changes and updates made to each ticket.
 
-**FR11: Ticket assignment and reassignment** 
+**FR11 - Ticket assignment and reassignment:** 
 If the user is authorized, the system must allow the user to assign and reassign tickets to different members of the support team.
 
-**FR12: Notifications** 
+**FR12 - Notifications:** 
 The system should send automatic notifications to users when a new ticket is assigned to them or when there are updates to existing tickets.
 
-**FR13: Tickets assigned** 
+**FR13 - Tickets assigned:** 
 The user shall be able to access a list of assigned tickets.
 
-**FR14: Solutions history** 
+**FR14 - Solutions history:** 
 The system should allow users to add notes and implemented solutions to each ticket for future reference.
 
-**FR15: Accessibility** 
+**FR15 - Accessibility:** 
 The user shall be able to access the application through different web browsers, such as Google Chrome, Microsoft Edge and Firefox.
 
-**FR16: Reset password** 
+**FR16 - Reset password:** 
 In case the user has forgotten his/her password, the system must allow the user to reset it.
 
-**FR17: Administrator permissions** 
-
+**FR17 - Administrator permissions-** 
 The system must allow administrators to manage user accounts, assign roles and permissions, and disable accounts as needed.
 
-**FR18: Statistics generation** 
-
+**FR18 - Statistics generation:** 
 If a statistics section is included, the system should be able to generate periodic reports showing metrics such as average resolution time and team workload.
 
-
-**FR19: Communication channels**
-
+**FR19 - Communication channels:**
 The system could have the ability to connect to communication tools, such as e-mail or live chat. 
 
-
-**FR20: Import files** 
+**FR20 - Import files:** 
 The system should allow users to attach relevant files, such as screenshots or documents.
 ## 3.3. Usability Requirements
 **UR01:** The system must allow users to access any function in no more than three clicks, ensuring fast and efficient navigation at all times.
