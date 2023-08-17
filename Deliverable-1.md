@@ -317,4 +317,6 @@ Under peak load conditions, the system must be able to handle at least 100 suppo
 
 
 ## 3.6. Design Constrains
-The only design restrictions are the use of django and for the creation of the server and the development of the application as such.
+**DC01:** Server creation and application development must be implemented with Django and Python.
+**DC02:** Since sensitive medical and personal data will be handled, the system must comply with regulations such as HIPAA or other privacy and medical data security regulations.
+**DC03:** The system must include artificial intelligence for data analytics.
