@@ -93,7 +93,9 @@ Latency constraints due to network or performance issues could limit the softwar
 * **Regulations and standards:** 
 The need to comply with specific regulations could limit the flexibility of the software and require adaptations to meet security regulations and industry standards.
 ## 1.4. Definitions
-**QTA:** This is the name of the product is being developed and it means Quicker Ticket Assistant
+* **QTA:** This is the name of the product is being developed and it means Quicker Ticket Assistant
+* **WebSocket:** is a technology that makes it possible to open an interactive communication session between the user's browser and a server.
+
 # 2. References
 Samples of inputs and outputs formats:
 
