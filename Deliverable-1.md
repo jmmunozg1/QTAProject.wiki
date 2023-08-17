@@ -254,20 +254,24 @@ The system interface should follow a consistent design and visual style across a
 
 ## 3.4. Performance Requirements
 
-***Static Performance Requirements:***
+**Static Performance Requirements:**
 
-(a) The system must be capable of supporting a minimum of 10 terminals concurrently.
+**PR01:** 
+The system must be able to support a minimum of ten terminals concurrently.
 
-b) The system must be able to handle at least 20 concurrent users.
+**PR02:** 
+The system must be able to handle a minimum of fifty concurrent users.
 
-c) The system must be able to handle a database with up to 1000 support call and ticket records.
+**PR03:**
+ The system must be able to handle a database with up to 1000 call records and support tickets.
 
+**Dynamic performance requirements:**
 
-***Dynamic Performance Requirements:***
+**PR04:**
+ The system must be able to process at least 40 transactions (ticket creation and update) per minute during peak demand hours.
 
-a) The system must be capable of processing at least 20 transactions (ticket creation and update) per minute during peak demand hours.
-
-c) During peak load conditions, the system must be able to handle at least 50 support calls and generate tickets in one hour.
+**PR05:** 
+Under peak load conditions, the system must be able to handle at least 100 support calls and generate tickets in one hour.
 
 ## 3.5. Logical Database Requirements
 ***Types of information used by various functions:***
