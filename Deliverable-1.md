@@ -325,3 +325,5 @@ Since sensitive medical and personal data will be handled, the system must compl
 
 **DC03 - Inclusion of IA for Data Analytics:** 
 The system must include artificial intelligence for data analytics.
+# 4. Video
+[Link](https://youtu.be/wMtK4Y4zLz4)
