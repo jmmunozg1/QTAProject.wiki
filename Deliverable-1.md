@@ -243,19 +243,15 @@ The system could have the ability to connect to communication tools, such as e-m
 **FR20 - Import files:** 
 The system should allow users to attach relevant files, such as screenshots or documents.
 ## 3.3. Usability Requirements
-**UR01:** The system must allow users to access any function in no more than three clicks, ensuring fast and efficient navigation at all times.
+**UR01 - Efficient Access to Functions:** The system must allow users to access any function in no more than three clicks, ensuring fast and efficient navigation at all times.
 
-**UR02:** 
-Interface options and actions must be clearly labelled and easily understandable to users, avoiding ambiguous technical terms.
+**UR02 - Clear and Understandable Labels:** Interface options and actions should be clearly labelled and easily understandable to users, avoiding ambiguous technical terms.
 
-**UR03:** 
-The system should provide immediate visual feedback after users perform an action, such as confirmation that a ticket has been updated.
+**UR03 - Immediate Visual Feedback:** The system should provide immediate visual feedback after users perform an action, such as confirmation that a ticket has been updated.
 
-**UR04:** The interface should be responsive and adaptable to different screen sizes, ensuring that users have a consistent experience on devices of different dimensions.
+**UR04 - Screen Adaptability:** The interface must be responsive and adaptable to different screen sizes, ensuring that users have a consistent experience on devices of different dimensions.
 
-**UR05:** 
-The system interface should follow a consistent design and visual style across all screens and elements, ensuring a uniform and recognisable user experience at all times.
-
+**UR05 - Visual Interface Consistency:** The system interface must follow a consistent design and visual style across all screens and elements, ensuring a uniform and recognisable user experience at all times.
 ## 3.4. Performance Requirements
 
 **Static Performance Requirements:**
