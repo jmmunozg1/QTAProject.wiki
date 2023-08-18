@@ -256,72 +256,72 @@ The system should allow users to attach relevant files, such as screenshots or d
 
 **Static Performance Requirements:**
 
-**PR01:** 
+**PR01 - Concurrent Terminal Capacity:** 
 The system must be able to support a minimum of ten terminals concurrently.
 
-**PR02:** 
+**PR02 - Concurrent User Capacity:** 
 The system must be able to handle a minimum of fifty concurrent users.
 
-**PR03:**
+**PR03 - Database Capacity for Records:**
  The system must be able to handle a database with up to 1000 call records and support tickets.
 
 **Dynamic performance requirements:**
 
-**PR04:**
+**PR04 - Peak Hours Transaction Performance:**
  The system must be able to process at least 40 transactions (ticket creation and update) per minute during peak demand hours.
 
-**PR05:** 
+**PR05 - Maximum Load Call and Ticket Management:** 
 Under peak load conditions, the system must be able to handle at least 100 support calls and generate tickets in one hour.
 
 ## 3.5. Logical Database Requirements
 **Types of information used by the different functions:**
 
-**LDR01:** 
+**LDR01 - Support Call Details Storage:** 
 Details of support calls, including customer name, contact number, problem description and problem category, should be stored in the database.
 
 **Frequency of use:**
 
-**LDR02:** 
+**LDR02 - Support Call Entry Frequency:** 
 Support call details should be entered into the database each time a customer places a call.
 Access capabilities:
 
-**LDR03:** 
+**LDR03 - Administrator Access Capability:** 
 Users with "Administrator" roles must have full access to all system functions and data.
 
-**LDR04:** 
+**LDR04 - Support Agent Access Restrictions:** 
 Users with "Support Agent" roles should only be able to view and update requests assigned to them.
 
 **Data entities and their relationships:**
 
-**LDR05:** 
+**LDR05 - Ticket-Customer Entity Relationship:** 
 The "Ticket" entity must be related to the "Customer" entity to maintain a record of each customer's support requests.
 
-**LDR06:** 
+**LDR06 - Support Agent-Tickets Entity Relationship:** 
 The "Support Agent" entity must be related to the "Tickets" entity to assign tickets to specific agents and track their activity.
 
 **Integrity constraints:**
 
-**LDR07:** 
+**LDR07 - Mandatory Field Integrity:** 
 Mandatory fields, such as customer name and problem description, must not be empty when entering a new support call in the database.
 
-**LDR08:**
+**LDR08 - Ticket Status Constraint:**
  Ticket statuses can only be "New", "In Progress", "Completed" or "Pending", and values other than these are not allowed.
 
 **Data retention requirements:**
 
-**LDR09:** 
+**LDR09 - Support Call and Ticket Data Retention:** 
 Support call and ticket records must be retained in the database for at least 2 years to meet possible regulatory requirements.
 
-**LDR10:** 
+**LDR10 - User Activity and Ticket Change Record Retention:** 
 Records of user activity and changes made to tickets must be retained in case of future problems.
 
 
 ## 3.6. Design Constrains
-**DC01:**
+**DC01 - Server and Application Development with Django and Python:**
  Server creation and application development must be implemented with Django and Python.
 
-**DC02:** 
+**DC02 - Compliance with Medical Data Regulations:** 
 Since sensitive medical and personal data will be handled, the system must comply with regulations such as HIPAA or other privacy and medical data security regulations.
 
-**DC03:** 
+**DC03 - Inclusion of IA for Data Analytics:** 
 The system must include artificial intelligence for data analytics.
