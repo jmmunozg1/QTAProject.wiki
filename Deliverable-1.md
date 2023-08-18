@@ -183,10 +183,10 @@ Special Packaging and Fulfillment Instructions for QTA:
 ## 3.1. External Interfaces
 The system could be integrated with external real-time communication interfaces, such as the WebSocket API. 
 ## 3.2. Functions
-### **FR01 - Creation of tickets:** 
+**FR01 - Creation of tickets:** 
 The system shall allow users to create tickets with detailed information, such as customer name, problem description, date, priority, status and category.
 
-### **FR02 - Identifier assignment:** 
+**FR02 - Identifier assignment:** 
 The system shall automatically generate a unique tracking number for each ticket.
 
 ### **FR03 - Status update:** 
@@ -231,7 +231,7 @@ The user shall be able to access the application through different web browsers,
 ### **FR16 - Reset password:** 
 In case the user has forgotten his/her password, the system must allow the user to reset it.
 
-### **FR17 - Administrator permissions-** 
+### **FR17 - Administrator permissions:** 
 The system must allow administrators to manage user accounts, assign roles and permissions, and disable accounts as needed.
 
 ### **FR18 - Statistics generation:** 
@@ -278,42 +278,46 @@ The system must be able to handle a minimum of fifty concurrent users.
 Under peak load conditions, the system must be able to handle at least 100 support calls and generate tickets in one hour.
 
 ## 3.5. Logical Database Requirements
-***Types of information used by various functions:***
+**Types of information used by the different functions:**
 
-* Support call details, including customer name, contact number, problem description and problem category, should be stored in the database.
+**LDR01:** 
+Details of support calls, including customer name, contact number, problem description and problem category, should be stored in the database.
 
+**Frequency of use:**
 
-***Frequency of use:***
+**LDR02:** 
+Support call details should be entered into the database each time a customer places a call.
+Access capabilities:
 
-* Support call details should be entered into the database each time a customer places a call.
+**LDR03:** 
+Users with "Administrator" roles must have full access to all system functions and data.
 
+**LDR04:** 
+Users with "Support Agent" roles should only be able to view and update requests assigned to them.
 
-***Access Capabilities:***
+**Data entities and their relationships:**
 
-* Users with "Administrator" roles must have full access to all system functions and data.
+**LDR05:** 
+The "Ticket" entity must be related to the "Customer" entity to maintain a record of each customer's support requests.
 
-* Users with "Support Agent" roles should only be able to view and update tickets assigned to them.
+**LDR06:** 
+The "Support Agent" entity must be related to the "Tickets" entity to assign tickets to specific agents and track their activity.
 
+**Integrity constraints:**
 
-***Data entities and their relationships:***
+**LDR07:** 
+Mandatory fields, such as customer name and problem description, must not be empty when entering a new support call in the database.
 
-* The "Ticket" entity must be related to the "Customer" entity to maintain a record of each customer's support requests.
+**LDR08:**
+ Ticket statuses can only be "New", "In Progress", "Completed" or "Pending", and values other than these are not allowed.
 
-* The "Support Agent" entity must be related to the "Tickets" entity to assign tickets to specific agents and track their activity.
+**Data retention requirements:**
 
+**LDR09:** 
+Support call and ticket records must be retained in the database for at least 2 years to meet possible regulatory requirements.
 
-***Completeness constraints:***
-
-* Required fields, such as customer name and problem description, must not be empty when entering a new support call into the database.
-
-* Ticket statuses can only be "New", "In Progress", "Completed" or "Pending", and values other than these are not allowed.
-
-
-***Data Retention Requirements:***
-
-* Support call and ticket records must be retained in the database for at least 5 years to meet potential regulatory requirements.
-
-* Records of user activity and changes made to tickets must be maintained in case of future issues.
+**LDR10:** 
+Records of user activity and changes made to tickets must be retained in case of future problems.
 
 
 ## 3.6. Design Constrains
