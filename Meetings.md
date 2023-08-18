@@ -20,6 +20,17 @@
 
 **Tasks:** Pending to make the video and plan the pitch
 
+# Meeting 3
+**Date:** 08/17/2023
+
+**Time:** 9:00AM
+
+**Meeting Duration:** 3 hours
+
+**Progress:** During this meeting we finalized the first deliverable and created a project in the repository to define the tasks to be performed by each team member.
+
+**Tasks:** We will start implementing the first functionalities of our project.
+
 
 
 
