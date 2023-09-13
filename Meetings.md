@@ -31,6 +31,15 @@
 
 **Tasks:** We will start implementing the first functionalities of our project.
 
+# Meeting 4
+**Date:** 13/09/2023
 
+**Time:** 12:00m
+
+**Meeting Duration:** 1 hour 30 minutes
+
+**Progress:** During today's meeting the market research was completed and it is worth mentioning that there is a growing demand for these products. The study identified that consumers increasingly need more efficiency in the creation and management of these tickets, as relevant software we have "zendesk" and "invgate". We also performed the creation of the logo, the selection of templates, as well as the creation of mockups, data diagrams, components and deployment.
+
+**Tasks:** Complete specific requirements and begin code.
 
 
