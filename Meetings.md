@@ -10,7 +10,7 @@
 **Tasks:** Complete the references and specific requirements.
 
 # Meeting 2
-**Date:** 08/14/2023
+**Date:** 14/08/2023
 
 **Time:** 12:00M
 
@@ -21,7 +21,7 @@
 **Tasks:** Pending to make the video and plan the pitch
 
 # Meeting 3
-**Date:** 08/17/2023
+**Date:** 17/08/2023
 
 **Time:** 9:00AM
 
@@ -32,7 +32,7 @@
 **Tasks:** We will start implementing the first functionalities of our project.
 
 # Meeting 4
-**Date:** 13/09/2023
+**Date:** 31/08/2023
 
 **Time:** 12:00m
 
@@ -41,5 +41,21 @@
 **Progress:** During today's meeting the market research was completed and it is worth mentioning that there is a growing demand for these products. The study identified that consumers increasingly need more efficiency in the creation and management of these tickets, as relevant software we have "zendesk" and "invgate". We also performed the creation of the logo, the selection of templates, as well as the creation of mockups, data diagrams, components and deployment.
 
 **Tasks:** Complete specific requirements and begin code.
+
+# Meeting 5
+**Date:** 13/09/2023
+
+**Time:** 12:00m
+
+**Meeting Duration:** 4 hours
+
+**Progress:** During this meeting we developed the functionalities planned for the first sprint of the project. Developed functionalities: FR07 - Search and filtering, FR06 - Category and priority display, FR05 - Ticket template, FR02 - Identifier assignment, FR01 - Creation of the Tickets.
+
+**issues:** Problems when committing to the github repository.
+
+**Task:** Start with the development of the second sprint's functionalities.
+
+
+
 
 
