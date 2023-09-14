@@ -1,5 +1,6 @@
 # 1. Architecture & Data 
 ## 1.1. Deployment Diagram
+[![Deployment-diagram.png](https://i.postimg.cc/T1rXPxWn/Deployment-diagram.png)](https://postimg.cc/y3YGfwjN)
 ## 1.2. Component Diagram 
 [![Component-diagram-1-copia.png](https://i.postimg.cc/02P6sQgk/Component-diagram-1-copia.png)](https://postimg.cc/grtcyGkQ)
 ## 1.3. Data Model
