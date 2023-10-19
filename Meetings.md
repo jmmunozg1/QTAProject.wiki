@@ -55,7 +55,16 @@
 
 **Task:** Start with the development of the second sprint's functionalities.
 
+# Meeting 6
+**Date:** 8/10/2023
 
+**Time:** 10:00 am
+
+**Meeting Duration:** 2 hours
+
+**Progress:** During this meeting we work in the Front-end of the aplications. We made some changes, like the colors and design of the main screens. Also we fixed the trouble with the git commits.
+
+**Task:** Start with the development of the elapsed time.
 
 
 
