@@ -6,4 +6,5 @@
 ## 1.3. Data Model
 [![Database-Diagram.jpg](https://i.postimg.cc/XXMyB8mC/Database-Diagram.jpg)](https://postimg.cc/CnNKWjFh)
 # 2. Corporate image
+[![sloganqta.png](https://i.postimg.cc/vHC9kqXy/sloganqta.png)](https://postimg.cc/VdBdbF3Z)
 # 3. Video
