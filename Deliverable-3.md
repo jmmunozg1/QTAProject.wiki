@@ -7,8 +7,6 @@
 [![Database-Diagram.jpg](https://i.postimg.cc/XXMyB8mC/Database-Diagram.jpg)](https://postimg.cc/CnNKWjFh)
 # 2. Corporate image
 [![sloganqta.png](https://i.postimg.cc/vHC9kqXy/sloganqta.png)](https://postimg.cc/VdBdbF3Z)
-[Captura-de-pantalla-2023-10-19-105306.png](https://postimg.cc/gw8Rxx6q)
-[Captura-de-pantalla-2023-10-19-105429.png](https://postimg.cc/4YZRDMQf)
 * **Why this logo?:**
 The QTA Logo Is A Green Heart With A Heartbeat Behind It. The Heart Represents The Care And Attention Given To Patients, While The Heartbeat Represents The Efficiency And Effectiveness Of The System. The Logo Is A Symbol Of Hope And Optimism, And Represents The Belief That QTA Can Help Improve Healthcare And The Quality Of Life For Patients.
 * **Why this Slogan?:**
