@@ -73,7 +73,9 @@
 
 **Meeting Duration:** 2:30 hours
 
-**Progress:** During this meeting we work in the elapsed time. Also we improved some funcionalities.
+**Progress:** During this meeting we developed five functionalities. FR02:Identifier assignment, FR04: Ticket Editing, FR09: Timer, FR03: Status update, FR21:Log in. Also we improved some pages of the aplication (Style and design).
+
+**Tasks:** Start with the data analytics functionalities.
 
 
 
