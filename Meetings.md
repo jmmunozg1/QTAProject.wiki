@@ -66,5 +66,16 @@
 
 **Task:** Start with the development of the elapsed time.
 
+# Meeting 7
+**Date:** 15/10/2023
+
+**Time:** 02:00 pm
+
+**Meeting Duration:** 2:30 hours
+
+**Progress:** During this meeting we work in the elapsed time. Also we improved some funcionalities.
+
+
+
 
 
