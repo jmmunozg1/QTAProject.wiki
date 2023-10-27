@@ -19,5 +19,11 @@ The Slogan "Do More, Wait Less" Encapsulates The Essence Of Our Request Manageme
 [Meetings](https://github.com/jmmunozg1/QTAProject/wiki/Meetings)
 * In this link you can access the team meetings. The last three meetings indicate what has been developed for this sprint.
 ## 4.3. Retrospective
+* What should we continue to do?:
+We should continue to meet every week to discuss the functionalities that we will develop, and it is also important to gather information from the internet or other sources, such as the monitors or directly with the teacher.
+* What should we start doing?:
+We should start developing everything related to data analytics oriented to our project. On the other hand, we should define whether to implement the database inside or outside the server.
+* What should we stop doing?:
+We should stop procrastinating on the most important functions of our project.
 # 5. Sprint Review
 The sprint review is made during class time
