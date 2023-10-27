@@ -15,6 +15,8 @@ The Slogan "Do More, Wait Less" Encapsulates The Essence Of Our Request Manageme
 [Deliveravle 3 - QTA Project](https://youtu.be/Q8rPLB2UKGE?si=gI0ezEGPOxOSa-9f)
 # 4. Project Management
 ## 4.1. Backlog
+[Backlog QTA Project](https://github.com/users/jmmunozg1/projects/3)
+* In this link you will find the Backlog of our project with updated tasks and responsibles, also acceptance criteria were included for each task.
 ## 4.2. Weekly Meetings
 [Meetings](https://github.com/jmmunozg1/QTAProject/wiki/Meetings)
 * In this link you can access the team meetings. The last three meetings indicate what has been developed for this sprint.
