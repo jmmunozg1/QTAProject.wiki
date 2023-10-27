@@ -15,6 +15,7 @@ The Slogan "Do More, Wait Less" Encapsulates The Essence Of Our Request Manageme
 # 4. Project Management
 ## 4.1. Backlog
 ## 4.2. Weekly Meetings
+Meetings
 ## 4.3. Retrospective
 # 5. Sprint Review
 The sprint review is made during class time
