@@ -12,6 +12,7 @@ The QTA Logo Is A Green Heart With A Heartbeat Behind It. The Heart Represents T
 * **Why this Slogan?:**
 The Slogan "Do More, Wait Less" Encapsulates The Essence Of Our Request Management System, QTA. With QTA, Users Can Accomplish A Greater Number Of Tasks In Less Time, Boosting Productivity And Efficiency. Furthermore, The Wait Time For Responses Is Significantly Reduced, Providing A More Agile And Satisfying Experience For Users.
 # 3. Video
+[Deliveravle 3 - QTA Project](https://youtu.be/Q8rPLB2UKGE?si=gI0ezEGPOxOSa-9f)
 # 4. Project Management
 ## 4.1. Backlog
 ## 4.2. Weekly Meetings
