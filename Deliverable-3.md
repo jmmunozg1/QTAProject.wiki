@@ -6,7 +6,47 @@
 ## 1.3. Data Model
 [![Database-Diagram.jpg](https://i.postimg.cc/XXMyB8mC/Database-Diagram.jpg)](https://postimg.cc/CnNKWjFh)
 ### **Data dictionary**
+**Table: User**
+* user_id:(Type: INTEGER, Primary key)
+* userName:(Type: VARCHAR(50))
+* password:(Type: VARCHAR(50))
 
+**Table: Customer**
+* customer_id:(Type: INTEGER, Primary key)
+* user_id:(Type: INTEGER, Foreign key from 'User')
+* customerName:(Type: VARCHAR(50))
+* contactNumber:(Type: INTEGER)
+* emailAdress:(Type: VARCHAR(30))
+* place:(Type: VARCHAR(50))
+
+**Table: SupportAgent**
+* supportAgent_id:(Type: INTEGER, Primary key)
+* user_id:(Type: INTEGER, Foreign key from 'User')
+
+**Table: supportCall**
+* call_id: INTEGER
+* customerName:(Type: VARCHAR(50), Foreign key from 'Customer')
+* supportAgent_id:(Type: INTEGER, Foreign key from 'supportAgent')
+* callDate:(Type: DATE)
+* callHour:(Type: INTEGER)
+* elapsedTime:(Type: INTEGER)
+* problemDescription:(Type: VARCHAR(100))
+* ticket_id:(Type: INTEGER, Foreign key from 'Ticket')
+
+**Table: Ticket**
+* ticket_id:(Type:INTEGER, Primary key)
+* ticket_number:(Type: VARCHAR(20))
+* creationDate:(Type: DATE)
+* priority:(Type: VARCHAR(20))
+* Discussion: (Type: VARCHAR(50))
+* supportAgent_id:(Type: INTEGER, Foreign key from 'supportAgent')
+* customer_id:(Type: INTEGER, Foreign key from 'Customer')
+* state:(Type: VARCHAR(15))
+* source:(Type: VARCHAR(15))
+* equipment:(Type: VARCHAR(15))
+* 1st-follow-up:(Type: VARCHAR(100))
+* 2st-follow-up:(Type: VARCHAR(100))
+* 3st-follow-up:(Type: VARCHAR(100))
 # 2. Corporate image
 [![sloganqta.png](https://i.postimg.cc/vHC9kqXy/sloganqta.png)](https://postimg.cc/VdBdbF3Z)
 * **Why this logo?:**
