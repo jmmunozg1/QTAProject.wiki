@@ -74,7 +74,7 @@ The Slogan "Do More, Wait Less" Encapsulates The Essence Of Our Request Manageme
 * In this link you will find the Backlog of our project with updated tasks and responsibles, also acceptance criteria were included for each selected, In progress and done tasks.
 ## 4.2. Weekly Meetings
 [Meetings](https://github.com/jmmunozg1/QTAProject/wiki/Meetings)
-* In this link you can access the team meetings. The last three meetings indicate what has been developed for this sprint.
+* In this link you can access the team meetings. The last two meetings indicate what has been developed for this sprint.
 ## 4.3. Retrospective
 * **What should we continue to do?**:
  We should continue to meet every week to discuss the functionalities that we will develop, and it is also important to gather information from the internet or other sources, such as the monitors or directly with the teacher.
