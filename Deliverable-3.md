@@ -5,6 +5,8 @@
 [![Component-diagram-1-copia.png](https://i.postimg.cc/02P6sQgk/Component-diagram-1-copia.png)](https://postimg.cc/grtcyGkQ)
 ## 1.3. Data Model
 [![Database-Diagram.jpg](https://i.postimg.cc/XXMyB8mC/Database-Diagram.jpg)](https://postimg.cc/CnNKWjFh)
+### **Data dictionary**
+
 # 2. Corporate image
 [![sloganqta.png](https://i.postimg.cc/vHC9kqXy/sloganqta.png)](https://postimg.cc/VdBdbF3Z)
 * **Why this logo?:**
