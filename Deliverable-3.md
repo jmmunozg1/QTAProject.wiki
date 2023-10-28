@@ -47,6 +47,19 @@
 * **1st-follow-up**: (Type: VARCHAR(100))
 * **2st-follow-up**: (Type: VARCHAR(100))
 * **3st-follow-up**: (Type: VARCHAR(100))
+
+**Relations**:
+* A **user** can be a **customer** or a **support agent**
+* A **customer** can make **many calls**, therefore **many tickets** can be assigned to him.
+* A **support agent** can handle **many calls** and therefore create **many tickets**.
+* **One ticket** can have **many support calls**, due to the three follow-ups.
+
+**Restrictions**:
+* The ticket priority can only take values from a predefined list (e.g. Urgent, Very Important, Important and Regular).
+* The ticket status can only take values from a drop-down list (New, In Progress, Completed).
+* Ticket follow-ups can only be completed if the ticket has been previously created.
+* The elapsed time takes values from a stopwatch.
+
 # 2. Corporate image
 [![sloganqta.png](https://i.postimg.cc/vHC9kqXy/sloganqta.png)](https://postimg.cc/VdBdbF3Z)
 * **Why this logo?:**
