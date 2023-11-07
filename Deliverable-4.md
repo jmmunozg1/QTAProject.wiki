@@ -24,7 +24,7 @@ In this link you will find QTA Repository with each commit and README File.
 * **What should we continue to do?**:
  We should continue to look for information on the Internet or from other sources, such as the teacher or people who are familiar with our software. On the other hand, we should continue working on the project, since from our point of view, it has a lot of potential.
 * **What should we start doing?**:
- We should start to have a concrete vision of what we want for the future of this project, whether we will continue working on it or not. In addition, it is essential to take into account all constructive opinions of potential users to improve our location.
+ We should start to have a concrete vision of what we want for the future of this project, whether we will continue working on it or not. In addition, it is essential to take into account all constructive opinions of potential users to improve our aplication.
 * **What should we stop doing?**:
 We should stop procrastinating with project development and be more orderly with project documentation.
 # 9. Sprint review
