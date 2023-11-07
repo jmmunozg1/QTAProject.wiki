@@ -1,5 +1,7 @@
 # 1. Project requirements
-| Requirement identifier | Requirement | Developed (Yes/No) |
+| Requirement 
+  identifier | Requirement | Developed 
+(Yes/No) |
 | ------------ | ------------ | ------------ |
 | Celda 1,1    | Celda 1,2    | Celda 1,3    |
 | Celda 2,1    | Celda 2,2    | Celda 2,3    |
