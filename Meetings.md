@@ -77,6 +77,30 @@
 
 **Tasks:** Start with the data analytics functionalities.
 
+# Meeting 8
+**Date:** 30/10/2023
+
+**Time:** 12:00 m
+
+**Meeting Duration:** 1:30 hours
+
+**Progress:** During this meeting we investigated the applications of data analytics for our project. In addition, we defined the metrics to be used in the application, these include: medical equipment with more reports, priority histogram, status pie and most common status.
+
+**Tasks:** investigate which python libraries or algorithms are useful to implement data analytics functions in our application.
+
+# Meeting 9
+**Date:** 2/11/2023
+
+**Time:** 09:00 am
+
+**Meeting Duration:** 2:00 hours
+
+**Progress:** In this meeting we looked for the appropriate libraries for the data analytics of our project, of which we highlight three: Pandas, NumPy and matplotlib. Later, we started with the implementation of a function that displays statistical data, only using 'Pandas'.
+
+**Tasks:** The function performed returns images in .jpg format, so every time a statistic is updated a new image is generated and has to be placed manually. Investigate how to fix this.
+
+
+
 
 
 
