@@ -3,25 +3,25 @@
 | ------------ | ------------ | ------------ |
 |  FR01   | **Creation of tickets:** The system shall allow users to create tickets with detailed information, such as customer name, problem description, date, priority, status and category.    | Celda 1,3    |
 |  FR02   | **Identifier assignment:** The system shall automatically generate a unique tracking number for each ticket.    | Celda 2,3    |
-|  FR03   | Celda 3,2    | Celda 3,3    |
-|  FR04   | Celda 3,2    | Celda 3,3    |
-|  FR05   | Celda 3,2    | Celda 3,3    |
-|  FR06   | Celda 3,2    | Celda 3,3    |
-|  FR07   | Celda 3,2    | Celda 3,3    |
-|  FR08   | Celda 3,2    | Celda 3,3    |
-|  FR09   | Celda 3,2    | Celda 3,3    |
-|  FR10   | Celda 3,2    | Celda 3,3    |
-|  FR11   | Celda 3,2    | Celda 3,3    |
-|  FR12   | Celda 3,2    | Celda 3,3    |
-|  FR13   | Celda 3,2    | Celda 3,3    |
-|  FR14   | Celda 3,2    | Celda 3,3    |
-|  FR15   | Celda 3,2    | Celda 3,3    |
-|  FR16   | Celda 3,2    | Celda 3,3    |
-|  FR17   | Celda 3,2    | Celda 3,3    |
-|  FR18   | Celda 3,2    | Celda 3,3    |
-|  FR19   | Celda 3,2    | Celda 3,3    |
-|  FR20   | Celda 3,2    | Celda 3,3    |
-|  FR21   | Celda 3,2    | Celda 3,3    |
+|  FR03   | **Status update:** The system shall allow users to update the status of tickets, including options such as "In progress", "Resolved" and "Pending".    | Celda 3,3    |
+|  FR04   | **    | Celda 3,3    |
+|  FR05   | **    | Celda 3,3    |
+|  FR06   | **    | Celda 3,3    |
+|  FR07   | **    | Celda 3,3    |
+|  FR08   | **    | Celda 3,3    |
+|  FR09   | **    | Celda 3,3    |
+|  FR10   | **    | Celda 3,3    |
+|  FR11   | **    | Celda 3,3    |
+|  FR12   | **    | Celda 3,3    |
+|  FR13   | **    | Celda 3,3    |
+|  FR14   | **    | Celda 3,3    |
+|  FR15   | **    | Celda 3,3    |
+|  FR16   | **    | Celda 3,3    |
+|  FR17   | **    | Celda 3,3    |
+|  FR18   | **    | Celda 3,3    |
+|  FR19   | **    | Celda 3,3    |
+|  FR20   | **    | Celda 3,3    |
+|  FR21   | **    | Celda 3,3    |
 
 # 2. Poster
 # 3. System design
