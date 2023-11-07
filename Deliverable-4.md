@@ -2,7 +2,7 @@
 | Requirement identifier | Requirement | Developed (Yes/No) |
 | ------------ | ------------ | ------------ |
 |  FR01   | **Creation of tickets:** The system shall allow users to create tickets with detailed information, such as customer name, problem description, date, priority, status and category.    | Celda 1,3    |
-|  FR02   | Celda 2,2    | Celda 2,3    |
+|  FR02   | **Identifier assignment:** The system shall automatically generate a unique tracking number for each ticket.    | Celda 2,3    |
 |  FR03   | Celda 3,2    | Celda 3,3    |
 |  FR04   | Celda 3,2    | Celda 3,3    |
 |  FR05   | Celda 3,2    | Celda 3,3    |
