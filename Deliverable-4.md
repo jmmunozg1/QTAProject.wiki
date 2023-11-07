@@ -21,5 +21,11 @@ In this link you will find QTA Repository with each commit and README File.
 [QTA Meetings](https://github.com/jmmunozg1/QTAProject/wiki/Meetings)
 * From meeting number eight onwards it is indicated what has been developed for this sprint. 
 ## 8.3. Retrospective
+* **What should we continue to do?**:
+ We should continue to meet every week to discuss the functionalities that we will develop, and it is also important to gather information from the internet or other sources, such as the monitors or directly with the teacher.
+* **What should we start doing?**:
+ We should start developing everything related to data analytics oriented to our project. On the other hand, we should define whether to implement the database inside or outside the server.
+* **What should we stop doing?**:
+ We should stop procrastinating on the most important functions of our project.
 # 9. Sprint review
 Review is made during class time.
