@@ -19,6 +19,7 @@ In this link you will find QTA Repository with each commit and README File.
 [QTA Backlog](https://github.com/users/jmmunozg1/projects/3)
 ## 8.2. Weekly meetings
 [QTA Meetings](https://github.com/jmmunozg1/QTAProject/wiki/Meetings)
+* From meeting number eight onwards it is indicated what has been developed for this sprint. 
 ## 8.3. Retrospective
 # 9. Sprint review
 Review is made during class time.
