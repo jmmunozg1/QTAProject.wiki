@@ -17,7 +17,7 @@
 |FR14|**Solutions history:** The system should allow users to add notes and implemented solutions to each ticket for future reference.|Yes|
 |FR15|**Accessibility:** The user shall be able to access the application through different web browsers, such as Google Chrome, Microsoft Edge and Firefox.|Yes|
 |FR16|**Reset password:** In case the user has forgotten his/her password, the system must allow the user to reset it.|No|
-|FR17|**Administrator permissions:** The system must allow administrators to manage user accounts, assign roles and permissions, and disable accounts as needed.|No|
+|FR17|**Administrator permissions:** The system must allow administrators to manage user accounts, assign roles and permissions, and disable accounts as needed.|Yes|
 |FR18|**Statistics generation:** If a statistics section is included, the system should be able to generate periodic reports showing metrics such as average resolution time and team workload.|Yes|
 |FR19|**Communication channels:** The system could have the ability to connect to communication tools, such as e-mail or live chat.|No|
 |FR20|**Import files:** The system should allow users to attach relevant files, such as screenshots or documents.|No|
