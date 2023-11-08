@@ -34,7 +34,7 @@
 [![Deployment-diagram.png](https://i.postimg.cc/T1rXPxWn/Deployment-diagram.png)](https://postimg.cc/y3YGfwjN)
 # 4. Usability analysis
 |Obervation|Possible improvement action|Improvement implementation (Yes/No)|
-|----------|---------------------------|-----------------------------------|
+|----------|---------------------------|:-----------------------------------:|
 |Users manually enter the id of each ticket|Generate the id of each ticket automatically|Yes|
 |When a ticket is created there is no record of the user who created it|Once the ticket is created, the name of the user who created it will be saved|Yes|
 |The user has to enter the priority and status of the ticket|Create drop-down lists for ticket priority and status with default options|Yes|
