@@ -36,9 +36,9 @@
 # 5. Future
 Below is a list of functionalities that could be developed in the future for the application:
 | Requirements  | 
-| :------------: |
+| ------------ |
 |**Task automation:** The system will have the ability to automatically update the status and priority of a ticket.|
-|**Comment and evaluation system:**The application will allow users, specifically customers, to rate and comment on the resolution of their requests.|
+|**Comment and evaluation system:** The application will allow users, specifically customers, to rate and comment on the resolution of their requests.|
 |**Automatic escalation:** The application shall automatically identify and escalate high priority or long pending tickets.|
 |**Event Calendar:** The application will allow users to schedule events and reminders related to tickets.|
 |**Ticket tracking and response times:** The system must allow users (Customers) to know the current status of their ticket.|
