@@ -11,9 +11,9 @@
 |FR08|**Export reports:** If the "Export Report" function is implemented, the system shall allow the user to download reports in supported formats, such as CSV.|Yes|
 |FR09|**Timer:** After the user creates a ticket, the system must assign a counter to the ticket.|Yes|
 |FR10|**History:** The system shall be able to track and display a history of changes and updates made to each ticket.|No|
-|FR11|**Ticket assignment and reassignment:** If the user is authorized, the system must allow the user to assign and reassign tickets to different members of the support team.|No|
+|FR11|**Ticket assignment and reassignment:** If the user is authorized, the system must allow the user to assign and reassign tickets to different members of the support team.|Yes|
 |FR12|**Notifications:** The system should send automatic notifications to users when a new ticket is assigned to them or when there are updates to existing tickets.|No|
-|FR13|**Tickets assigned:** The user shall be able to access a list of assigned tickets.|No|
+|FR13|**Tickets assigned:** The user shall be able to access a list of assigned tickets.|Yes|
 |FR14|**Solutions history:** The system should allow users to add notes and implemented solutions to each ticket for future reference.|Yes|
 |FR15|**Accessibility:** The user shall be able to access the application through different web browsers, such as Google Chrome, Microsoft Edge and Firefox.|Yes|
 |FR16|**Reset password:** In case the user has forgotten his/her password, the system must allow the user to reset it.|No|
