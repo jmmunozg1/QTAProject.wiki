@@ -33,6 +33,9 @@
 ## 3.4. Deployment view
 [![Deployment-diagram.png](https://i.postimg.cc/T1rXPxWn/Deployment-diagram.png)](https://postimg.cc/y3YGfwjN)
 # 4. Usability analysis
+|Obervation|Possible improvement action|Improvement implementation (Yes/No)|
+|----------|---------------------------|-----------------------------------|
+
 # 5. Future
 Below is a list of functionalities that could be developed in the future for the application:
 | Requirements  | 
