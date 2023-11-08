@@ -50,7 +50,7 @@ Below is a list of functionalities that could be developed in the future for the
 |**Event Calendar:** The application will allow users to schedule events and reminders related to tickets.|
 |**Ticket tracking and response times:** The system must allow users (Customers) to know the current status of their ticket.|
 |**Communication channels:** The system could have the ability to connect to communication tools, such as e-mail or live chat.|
-
+|When registering or editing a ticket, the user does not have a button to undo this action|In each of these templates place a cancel button that redirects users to the main screen|Yes|
 
 
 # 6. Repository
