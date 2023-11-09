@@ -24,7 +24,7 @@
 |FR21|**Log in:**The application must have an authentication form.|Yes|
 
 # 2. Poster
-[![Poster-medicamentos-para-donar-ilustrado-azul.png](https://i.postimg.cc/dVnp0nsP/Poster-medicamentos-para-donar-ilustrado-azul.png)](https://postimg.cc/mPz8XY18)
+[![Poster-medicamentos-para-donar-ilustrado-azul.jpg](https://i.postimg.cc/PqggGJfP/Poster-medicamentos-para-donar-ilustrado-azul.jpg)](https://postimg.cc/v1vqfQVs)
 # 3. System design
 ## 3.1. Logic view
 ## 3.2. Data model
