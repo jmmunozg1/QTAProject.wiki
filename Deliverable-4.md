@@ -27,6 +27,7 @@
 [![Poster-medicamentos-para-donar-ilustrado-azul.png](https://i.postimg.cc/dVnp0nsP/Poster-medicamentos-para-donar-ilustrado-azul.png)](https://postimg.cc/mPz8XY18)
 # 3. System design
 ## 3.1. Logic view
+[![Diagrama-en-blanco.png](https://i.postimg.cc/dQ6qps9D/Diagrama-en-blanco.png)](https://postimg.cc/fk3n0hph)
 ## 3.2. Data model
 [![Database-Diagram.jpg](https://i.postimg.cc/XXMyB8mC/Database-Diagram.jpg)](https://postimg.cc/CnNKWjFh)
 ## 3.3. Implementation view
