@@ -60,6 +60,7 @@ Below is a list of functionalities that could be developed in the future for the
 [QTA Repository](https://github.com/jmmunozg1/QTAProject)
 In this link you will find QTA Repository with each commit and README File.
 # 7. Video
+[Video - Deliverable 4 QTA Project](https://youtu.be/hpdULgfvcGk?si=fca8vgTkWW0FZHBU)
 # 8. Project management 
 ## 8.1. Backlog
 [QTA Backlog](https://github.com/users/jmmunozg1/projects/3)
